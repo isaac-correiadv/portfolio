@@ -1,0 +1,91 @@
+body {
+    background-color: #161b26;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+header{
+    border-bottom: 1px solid #969799;
+    padding-bottom: 4px
+}
+
+h1 {
+    color: #e8ede9;
+    font-size: small;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #edeeed;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+h2 {
+    color: #e7e7e7;;
+}
+
+#home p{
+    color: #969799;
+    font-weight: bold;
+}
+
+#tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#tecnologias h2 {
+    width: 100%;
+}
+
+#projetos p {
+    color: #3d4450;
+}
+
+#projetos h3{
+    color: #1f5a96;
+}
+
+#projetos article{
+    background-color: #e8e5de;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+}
+
+footer p {
+    color: #969799;
+}
+
+.minha-foto{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10%;
+}
+
+.sobre article{
+    background-color: #e8e5de;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+}
+
+#contatos article {
+    background-color: #e8e5de;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+}
+
+#contatos p {
+    color: #3d4450;
+}
