@@ -28,7 +28,7 @@ nav a {
 }
 
 h2 {
-    color: #e7e7e7;;
+    color: #e7e7e7;
 }
 
 #home p{
@@ -46,19 +46,34 @@ h2 {
     width: 100%;
 }
 
+#projetos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+
 #projetos p {
     color: #3d4450;
+}
+
+#projetos h2 {
+    width: 100%;
+    text-align: center;
 }
 
 #projetos h3{
     color: #1f5a96;
 }
 
-#projetos article{
-    background-color: #e8e5de;
+
+#projetos article {
+    width: 300px;
     padding: 20px;
-    border-radius: 12px;
-    max-width: 300px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
 }
 
 footer p {
